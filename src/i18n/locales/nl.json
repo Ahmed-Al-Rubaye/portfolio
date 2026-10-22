@@ -1,0 +1,23 @@
+{
+  "nav" : {
+    "home" : "Home",
+    "projects" : "Projecten",
+    "about" : "Over mij"
+  },
+  "home": {
+    "p1": "Speler één",
+    "role": "Software developer. Occasionally AFK.",
+    "intro": "Ik bouw web applicaties met ASP.NET Core en Blazor of React.",
+    "ftrdProjs": "Featured projecten",
+    "inventory": "Inventaris",
+    "others": "Andere",
+    "classLabel": "Klasse",
+    "class": "Full-stack ontwikkelaar",
+    "current": "Huidige missie",
+    "openToWork": "Beschikbaar voor werk"
+  },
+  "footer": {
+    "invitation": "Samenwerken?",
+    "thanks": "Bedankt voor het spelen"
+  }
+}

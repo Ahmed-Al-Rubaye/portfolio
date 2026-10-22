@@ -1,0 +1,23 @@
+{
+  "nav" : {
+    "home" : "Home",
+    "projects" : "Projects",
+    "about" : "About me"
+  },
+  "home": {
+    "p1": "Player one",
+    "role": "Software developer. Occasionally AFK.",
+    "intro": "I build web applications with ASP.NET Core and Blazor or React.",
+    "ftrdProjs": "Featured projects",
+    "inventory": "Inventory",
+    "others": "Others",
+    "classLabel": "Class",
+    "class": "Full-stack developer",
+    "current": "Current mission",
+    "openToWork": "Open to work"
+  },
+  "footer": {
+    "invitation": "Want to team up?",
+    "thanks": "Thanks for playing"
+  }
+}

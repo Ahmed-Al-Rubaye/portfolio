@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@import "@fontsource/chakra-petch/400.css";
+@import "@fontsource/chakra-petch/500.css";
+@import "@fontsource/chakra-petch/700.css";
+
+@theme {
+  --font-sans: "Chakra Petch", ui-sans-serif, system-ui, sans-serif;
+}
+
+@utility bg-grid {
+  background-image: 
+    linear-gradient(rgb(224 231 255 / 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(224 231 255 / 0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+  background-attachment: fixed;
+}
+
+@utility clip-cut {
+  clip-path: polygon(
+    12px 0, 100% 0,
+    100% calc(100% - 12px), calc(100% - 12px) 100%,
+    0 100%, 0 12px
+  );
+}
+
+@utility eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-indigo-200);
+
+  &::before {
+    content: "";
+    width: 2rem;
+    height: 0.25rem;
+    background-color: var(--color-amber-600);
+  }
+}
