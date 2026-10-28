@@ -6,15 +6,27 @@
   },
   "home": {
     "p1": "Player one",
-    "role": "Software developer. Occasionally AFK.",
+    "role": "Software developer.",
     "intro": "I build web applications with ASP.NET Core and Blazor or React.",
+    "viewProjects": "View projects",
+    "contactMe": "Contact me",
     "ftrdProjs": "Featured projects",
+    "viewAllProjectsBtn": "View all projects",
     "inventory": "Inventory",
     "others": "Others",
     "classLabel": "Class",
     "class": "Full-stack developer",
     "current": "Current mission",
-    "openToWork": "Open to work"
+    "openToWork": "Open to work",
+    "languagesLabel": "Languages",
+    "languages": "English · Dutch · Arabic"
+  },
+  "projects": {
+    "oneLiners": {
+      "calandra": "A beauty salon management and booking platform.",
+      "myGameList": "A web app for managing and viewing the games you played.",
+      "portfolio": "A portfolio website showcasing my projects and some information about me."
+    }
   },
   "footer": {
     "invitation": "Want to team up?",

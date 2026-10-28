@@ -6,15 +6,27 @@
   },
   "home": {
     "p1": "Speler één",
-    "role": "Software developer. Occasionally AFK.",
+    "role": "Software ontwikkelaar.",
     "intro": "Ik bouw web applicaties met ASP.NET Core en Blazor of React.",
+    "viewProjects": "Bekijk projecten",
+    "contactMe": "Contacteer me",
     "ftrdProjs": "Featured projecten",
+    "viewAllProjectsBtn": "Bekijk alle projecten",
     "inventory": "Inventaris",
     "others": "Andere",
     "classLabel": "Klasse",
     "class": "Full-stack ontwikkelaar",
     "current": "Huidige missie",
-    "openToWork": "Beschikbaar voor werk"
+    "openToWork": "Beschikbaar voor werk",
+    "languagesLabel": "Talen",
+    "languages": "Engels · Nederlands · Arabisch"
+  },
+  "projects": {
+    "oneLiners": {
+      "calandra": "Een beheer- en boekingsplatform voor schoonheidssalons",
+      "myGameList": "Een webapp om bij te houden en te bekijken welke games je hebt gespeeld.",
+      "portfolio": "Een portfoliowebsite met mijn projecten en wat informatie over mij."
+    }
   },
   "footer": {
     "invitation": "Samenwerken?",
