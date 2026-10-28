@@ -16,8 +16,8 @@ export default function Layout(){
         <main className="flex-1 py-7">
           <Outlet />
         </main>
-        <Footer />
       </div>
+      <Footer />
     </div>
    
   )
