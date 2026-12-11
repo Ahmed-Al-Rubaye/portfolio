@@ -1,4 +1,4 @@
-import { Outlet } from "react-router";
+import { Outlet, useLocation, useNavigationType } from "react-router";
 import Navbar from "../static/Navbar";
 import Footer from "../static/Footer";
 import { useEffect } from "react";
@@ -9,6 +9,15 @@ export default function Layout(){
   useEffect(() => {
   document.documentElement.lang = i18n.resolvedLanguage ?? "en";
 }, [i18n.resolvedLanguage]);
+
+  // New pages open at the top, or at the #section in the link. Back/forward keeps the browser's own position.
+  const {pathname, hash} = useLocation();
+  const navigationType = useNavigationType();
+  useEffect(() => {
+    if (hash) document.getElementById(hash.slice(1))?.scrollIntoView();
+    else if (navigationType !== "POP") window.scrollTo(0, 0);
+  }, [pathname, hash, navigationType]);
+
   return(
     <div className="min-h-dvh bg-grid bg-slate-700 text-indigo-100">
       <div className="min-h-dvh w-[90%] lg:w-[80%] mx-auto flex flex-col">

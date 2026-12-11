@@ -93,5 +93,57 @@
     "repository": "Repository",
     "privateRepository": "Privérepository",
     "detailsSoon": "Meer details volgen binnenkort."
+  },
+  "aboutPage": {
+    "eyebrow": "Over mij",
+    "title": "Hoi, ik ben Ahmed",
+    "subtitle": "Full-stack ontwikkelaar, backend eerst",
+    "intro": "Ik ben een developer uit België met een passie voor software en technologie. Van 2024 tot 2026 werkte ik bij de startup Everloop, waar ik de volledige backend bouwde van Calandra, een beheerplatform dat schoonheidssalons vandaag gebruiken.",
+    "projects": "Ik werk graag aan eigen projecten en leer graag nieuwe dingen. Voor MyGameList deed ik alles zelf, van de database en API tot de interface en hosting.",
+    "interests": "Backend development interesseert me het meest, maar ik sta open voor alles.",
+    "basedIn": "Woonplaats",
+    "location": "Helchteren, België",
+    "languagesLabel": "Talen",
+    "languages": "Nederlands, Engels, Arabisch",
+    "lookingForLabel": "Op zoek naar",
+    "lookingFor": "Backend, maar ik sta open voor alles",
+    "statusLabel": "Status",
+    "downloadCv": "Download mijn cv",
+    "experience": "Ervaring",
+    "jobs": {
+      "everloop": {
+        "title": "Full-stack ontwikkelaar",
+        "tasks": [
+          "Backend ontwikkeld in C# met .NET Web API's",
+          "Database opgezet en beheerd met Entity Framework Core en Supabase (PostgreSQL)",
+          "Eerste versie van het dashboard opgezet met React en TypeScript"
+        ]
+      },
+      "omp": {
+        "title": "Full-stack ontwikkelaar (stage)",
+        "tasks": [
+          "Aanpassingen en uitbreidingen aan de .NET-backend in C#",
+          "Dashboard ontwikkeld met React en TypeScript"
+        ]
+      }
+    },
+    "education": "Opleiding",
+    "studies": {
+      "pxl": {
+        "title": "Bachelor Toegepaste Informatica",
+        "school": "Hogeschool PXL"
+      }
+    },
+    "hobbiesTitle": "Hobby's",
+    "hobbies": [
+      "Boeken lezen",
+      "Gymmen",
+      "Verhalende games",
+      "Competitief programmeren",
+      "Computers bouwen"
+    ],
+    "contact": "Contacteer me",
+    "contactText": "Heb je een job, een project of een vraag? Neem gerust contact op.",
+    "emailMe": "Mail me"
   }
 }

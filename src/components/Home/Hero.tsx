@@ -22,7 +22,7 @@ export default function Hero(){
                 <NavLink to="/projects" className="clip-cut bg-slate-500 px-7 py-3 text-lg font-bold tracking-wide text-slate-900 uppercase hover:bg-slate-400">
                 {t("home.viewProjects")}
                 </NavLink>
-                <NavLink to="/about" className="clip-cut bg-slate-500 px-7 py-3 text-lg font-bold tracking-wide text-slate-900 uppercase hover:bg-slate-400">
+                <NavLink to="/about#contact" className="clip-cut bg-slate-500 px-7 py-3 text-lg font-bold tracking-wide text-slate-900 uppercase hover:bg-slate-400">
                 {t("home.contactMe")}
                 </NavLink>
             </div>

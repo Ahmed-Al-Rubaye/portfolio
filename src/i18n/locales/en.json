@@ -93,5 +93,57 @@
     "repository": "Repository",
     "privateRepository": "Private repository",
     "detailsSoon": "More details coming soon."
+  },
+  "aboutPage": {
+    "eyebrow": "About me",
+    "title": "Hi, I'm Ahmed",
+    "subtitle": "Full-stack developer, backend first",
+    "intro": "I'm a developer from Belgium with a passion for software and technology. From 2024 to 2026 I worked at the startup Everloop, where I built the entire backend of Calandra, a management platform that beauty salons use today.",
+    "projects": "I enjoy working on my own projects and learning new things. For MyGameList I did everything myself, from the database and API to the interface and hosting.",
+    "interests": "Backend development interests me most, but I'm open to anything.",
+    "basedIn": "Based in",
+    "location": "Helchteren, Belgium",
+    "languagesLabel": "Languages",
+    "languages": "Dutch, English, Arabic",
+    "lookingForLabel": "Looking for",
+    "lookingFor": "Backend, but open to anything",
+    "statusLabel": "Status",
+    "downloadCv": "Download my CV",
+    "experience": "Experience",
+    "jobs": {
+      "everloop": {
+        "title": "Full-stack developer",
+        "tasks": [
+          "Developed the backend in C# with .NET Web APIs",
+          "Set up and managed the database with Entity Framework Core and Supabase (PostgreSQL)",
+          "Set up the initial version of the dashboard with React and TypeScript"
+        ]
+      },
+      "omp": {
+        "title": "Full-stack developer (internship)",
+        "tasks": [
+          "Changed and extended the .NET backend in C#",
+          "Developed a dashboard with React and TypeScript"
+        ]
+      }
+    },
+    "education": "Education",
+    "studies": {
+      "pxl": {
+        "title": "Bachelor in Applied Computer Science",
+        "school": "PXL University of Applied Sciences"
+      }
+    },
+    "hobbiesTitle": "Hobbies",
+    "hobbies": [
+      "Reading books",
+      "Going to the gym",
+      "Story-driven games",
+      "Competitive programming",
+      "Building PCs"
+    ],
+    "contact": "Contact me",
+    "contactText": "Have a job, a project or a question? Get in touch.",
+    "emailMe": "Email me"
   }
 }
