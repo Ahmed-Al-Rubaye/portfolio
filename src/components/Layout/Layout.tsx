@@ -11,7 +11,7 @@ export default function Layout(){
 }, [i18n.resolvedLanguage]);
   return(
     <div className="min-h-dvh bg-grid bg-slate-700 text-indigo-100">
-      <div className="min-h-dvh w-[80%] mx-auto flex flex-col">
+      <div className="min-h-dvh w-[90%] lg:w-[80%] mx-auto flex flex-col">
         <Navbar />
         <main className="flex-1 py-7">
           <Outlet />

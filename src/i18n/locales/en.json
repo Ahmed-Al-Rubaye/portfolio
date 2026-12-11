@@ -26,6 +26,47 @@
       "calandra": "A beauty salon management and booking platform.",
       "myGameList": "A web app for managing and viewing the games you played.",
       "portfolio": "A portfolio website showcasing my projects and some information about me."
+    },
+    "details": {
+      "calandra": {
+        "overview": "Calandra brings everything a beauty salon runs on into one place: agenda, booking site, client files, team, checkout and stock. It comes in three versions: for people working on their own, for salons with a team, and for beauty schools with a clinic.",
+        "role": "I built the entire backend, plus a small part of the frontend early on.",
+        "features": [
+          "Day, week and month agenda with a column for every staff member",
+          "A booking site for every salon",
+          "One profile per client, linked by phone number, so there are no duplicate files",
+          "Checkout and payment history",
+          "Products and stock",
+          "A to-do list that fills itself with client notes and low stock",
+          "Contracts, body maps, campaigns and discounts",
+          "A school version where every class runs as its own salon"
+        ]
+      },
+      "myGameList": {
+        "overview": "MyGameList is a personal game library. It keeps track of which games you play, how long you played them, how much you liked them and what you thought of them. I use it myself, with over 200 games on my own list.",
+        "role": "I built everything: frontend, backend, database and hosting.",
+        "features": [
+          "A personal game list for every user, built on a shared game catalog",
+          "Ratings out of 10 and written reviews",
+          "Time played, with start and quit dates that can be just a year or month",
+          "Statuses from plan to play to finished, on hold or dropped",
+          "A dashboard with total hours, average rating and what you're currently playing",
+          "Filter by one or more genres and sort by rating, time played, status and more",
+          "Game pages with cover images",
+          "User accounts, with an admin role that manages the catalog"
+        ]
+      },
+      "portfolio": {
+        "overview": "This website. It shows who I am, what I work with and the projects I've built, with the details of each one on this page. It is designed to look like a game menu.",
+        "role": "I built everything: design, frontend and hosting.",
+        "features": [
+          "Available in English and Dutch, starting in your browser's language",
+          "A project carousel with cards that grow to show more",
+          "An overview of each project with its features, my role and the tech behind it",
+          "A custom design with its own shapes, colors and grid background",
+          "Projects loaded from one data file, so adding a new one is quick"
+        ]
+      }
     }
   },
   "footer": {
@@ -36,10 +77,21 @@
     "eyebrow": "Select stage",
     "title": "Projects",
     "hint": "Drag to scroll · hover to inspect · click to select",
-    "briefing": "Mission briefing",
-    "selected": "Stage {{num}} selected",
-    "noSelection": "No stage selected",
-    "noSelectionHint": "Click a card above to load its details here.",
-    "detailsSoon": "Project details coming soon."
+    "hintTouch": "Swipe to browse · tap to select",
+    "details": "Project details",
+    "overview": "Overview",
+    "features": "Features",
+    "role": "My role",
+    "started": "Started",
+    "status": "Status",
+    "statuses": {
+      "live": "Live",
+      "inUse": "Live and in use"
+    },
+    "techStack": "Tech stack",
+    "visitSite": "Visit site",
+    "repository": "Repository",
+    "privateRepository": "Private repository",
+    "detailsSoon": "More details coming soon."
   }
 }

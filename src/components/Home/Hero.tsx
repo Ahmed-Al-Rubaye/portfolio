@@ -9,14 +9,14 @@ export default function Hero(){
     }, [i18n.resolvedLanguage]);
     return(
       <>
-        <div className="flex flex-row">
+        <div className="flex flex-col gap-8 lg:flex-row lg:gap-0">
           <div className="flex flex-col w-full">
-          <h1 className="text-5xl font-bold uppercase w-full">
+          <h1 className="text-4xl sm:text-5xl font-bold uppercase w-full">
             Ahmed Al-Rubaye
-            <span className="block text-amber-600 text-3xl">{t("home.role")}</span>
+            <span className="block text-amber-600 text-2xl sm:text-3xl">{t("home.role")}</span>
             </h1>
 
-            <p className="block text-indigo-100 text-2xl">{t("home.intro")}</p>
+            <p className="block text-indigo-100 text-xl sm:text-2xl">{t("home.intro")}</p>
 
             <div className="mt-8 flex flex-wrap gap-4">
                 <NavLink to="/projects" className="clip-cut bg-slate-500 px-7 py-3 text-lg font-bold tracking-wide text-slate-900 uppercase hover:bg-slate-400">
@@ -33,8 +33,8 @@ export default function Hero(){
             </p>
             </div>
             
-            <div className="clip-cut flex flex-col bg-slate-800 border-t-amber-600 border-t-4 w-[50%] px-8 py-6">
-                <div className="flex flex-row space-x-20">
+            <div className="clip-cut flex flex-col bg-slate-800 border-t-amber-600 border-t-4 w-full px-5 py-6 sm:px-8 lg:w-[50%]">
+                <div className="flex flex-row gap-5 sm:gap-20">
                     <h3 className="flex flex-col border-b-amber-600 border-b-4 bg-slate-900 uppercase p-4 font-bold text-2xl">AA</h3>
                     <div className="flex flex-col *:text-indigo-200 *:uppercase">
                     <span className="text-sm">Player card</span>

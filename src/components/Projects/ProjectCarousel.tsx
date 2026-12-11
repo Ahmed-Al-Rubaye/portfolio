@@ -4,7 +4,7 @@ import type { Project, ProjectKey } from "../../data/projects";
 
 interface ProjectCarouselProps {
   projects: readonly Project[];
-  selectedKey: ProjectKey | null;
+  selectedKey: ProjectKey;
   onSelect: (key: ProjectKey) => void;
 }
 
@@ -53,7 +53,7 @@ export default function ProjectCarousel({ projects, selectedKey, onSelect }: Pro
 
   return (
     <div
-      className={`-mx-1 flex h-[28rem] items-center gap-5 overflow-x-auto overflow-y-hidden px-1 select-none [scrollbar-width:none] [&::-webkit-scrollbar]:hidden ${dragging ? "cursor-grabbing" : "cursor-grab"}`}
+      className={`-mx-1 flex h-[22rem] items-center lg:h-[28rem] pointer-coarse:snap-x pointer-coarse:snap-mandatory gap-5 overflow-x-auto overflow-y-hidden px-1 select-none [scrollbar-width:none] [&::-webkit-scrollbar]:hidden ${dragging ? "cursor-grabbing" : "cursor-grab"}`}
       onPointerDown={handlePointerDown}
       onPointerMove={handlePointerMove}
       onPointerUp={endDrag}
@@ -67,7 +67,7 @@ export default function ProjectCarousel({ projects, selectedKey, onSelect }: Pro
             type="button"
             onClick={() => handleSelect(proj.key)}
             aria-pressed={isSelected}
-            className={`project-card ${fill ? "project-card--fill" : ""} clip-cut relative cursor-[inherit] overflow-hidden border-t-6 bg-slate-800 text-left outline-none ${isSelected ? "border-amber-600" : "border-slate-600"} ${dragging ? "pointer-events-none" : ""}`}
+            className={`project-card ${fill ? "project-card--fill" : ""} clip-cut relative cursor-[inherit] overflow-hidden border-t-6 bg-slate-800 text-left outline-none focus-visible:border-amber-400 ${isSelected ? "border-amber-600" : "border-slate-600"} ${dragging ? "pointer-events-none" : ""}`}
           >
             {proj.image ? (
               <img src={proj.image} alt="" draggable={false} className="project-card-image" />

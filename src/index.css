@@ -105,4 +105,26 @@
       transition: max-height 180ms ease 360ms, opacity 180ms ease 390ms;
     }
   }
+
+  /* Small screens: there is no hover on touch, so cards keep one size, always
+     show their description, and the row is swiped however few cards there are. */
+  @media (width < 64rem) {
+    .project-card,
+    .project-card.project-card--fill {
+      &,
+      &:hover,
+      &:focus-visible {
+        flex: none;
+        width: min(78%, 22rem);
+        height: 20rem;
+        scroll-snap-align: center;
+        transition: none;
+      }
+    }
+
+    .project-card .project-card-desc {
+      max-height: none;
+      opacity: 1;
+    }
+  }
 }

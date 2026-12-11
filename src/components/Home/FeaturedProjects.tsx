@@ -7,7 +7,7 @@ export default function FeaturedProjects() {
   const {t} = useTranslation();
   return(
     <section>
-      <div className="flex flex-row justify-between items-center">
+      <div className="flex flex-row flex-wrap justify-between items-center gap-y-2">
         <h2 className="text-3xl font-bold uppercase">{t("home.ftrdProjs")}</h2>
         <a className="border-b-amber-600 border-b-4 text-sm" href="/projects">{t("home.viewAllProjectsBtn")} <ArrowRightIcon className="size-4 inline" /></a>
       </div>

@@ -26,6 +26,47 @@
       "calandra": "Een beheer- en boekingsplatform voor schoonheidssalons",
       "myGameList": "Een webapp om bij te houden en te bekijken welke games je hebt gespeeld.",
       "portfolio": "Een portfoliowebsite met mijn projecten en wat informatie over mij."
+    },
+    "details": {
+      "calandra": {
+        "overview": "Calandra brengt alles waar een schoonheidssalon op draait samen op één plek: agenda, boekingssite, klantenfiches, team, kassa en voorraad. Er zijn drie versies: voor wie alleen werkt, voor salons met een team en voor schoonheidsscholen met een kliniek.",
+        "role": "Ik heb de volledige backend gebouwd, en in het begin ook een klein deel van de frontend.",
+        "features": [
+          "Dag-, week- en maandagenda met een kolom voor elke medewerker",
+          "Een boekingssite voor elke salon",
+          "Eén profiel per klant, gekoppeld via telefoonnummer, zodat er geen dubbele fiches zijn",
+          "Kassa en betalingsgeschiedenis",
+          "Producten en voorraad",
+          "Een to-dolijst die zichzelf aanvult met klantnotities en lage voorraad",
+          "Contracten, lichaamskaarten, campagnes en kortingen",
+          "Een schoolversie waarin elke klas als een eigen salon werkt"
+        ]
+      },
+      "myGameList": {
+        "overview": "MyGameList is een persoonlijke gamebibliotheek. Je houdt er bij welke games je speelt, hoelang je ze hebt gespeeld, hoe goed je ze vond en wat je ervan dacht. Ik gebruik het zelf, met meer dan 200 games op mijn eigen lijst.",
+        "role": "Ik heb alles zelf gebouwd: frontend, backend, database en hosting.",
+        "features": [
+          "Een persoonlijke gamelijst voor elke gebruiker, op basis van een gedeelde gamecatalogus",
+          "Scores op 10 en geschreven reviews",
+          "Speeltijd, met start- en stopdatum die ook enkel een jaar of maand kan zijn",
+          "Statussen van gepland tot uitgespeeld, gepauzeerd of gestopt",
+          "Een dashboard met totale speeltijd, gemiddelde score en wat je nu speelt",
+          "Filteren op een of meer genres en sorteren op score, speeltijd, status en meer",
+          "Gamepagina's met coverafbeeldingen",
+          "Gebruikersaccounts, met een adminrol die de catalogus beheert"
+        ]
+      },
+      "portfolio": {
+        "overview": "Deze website. Hier zie je wie ik ben, waar ik mee werk en welke projecten ik heb gebouwd, met op deze pagina de details van elk project. Ze is ontworpen als een gamemenu.",
+        "role": "Ik heb alles zelf gebouwd: design, frontend en hosting.",
+        "features": [
+          "Beschikbaar in het Engels en Nederlands, te beginnen met de taal van je browser",
+          "Een projectcarrousel met kaarten die groter worden om meer te tonen",
+          "Een overzicht van elk project met de functies, mijn rol en de gebruikte technologieën",
+          "Een eigen design met eigen vormen, kleuren en een rasterachtergrond",
+          "Projecten uit één databestand, zodat een nieuw project snel is toegevoegd"
+        ]
+      }
     }
   },
   "footer": {
@@ -36,10 +77,21 @@
     "eyebrow": "Kies een level",
     "title": "Projecten",
     "hint": "Sleep om te scrollen · hover om te bekijken · klik om te selecteren",
-    "briefing": "Missiebriefing",
-    "selected": "Level {{num}} geselecteerd",
-    "noSelection": "Geen level geselecteerd",
-    "noSelectionHint": "Klik hierboven op een kaart om de details hier te laden.",
-    "detailsSoon": "Projectdetails volgen binnenkort."
+    "hintTouch": "Veeg om te bladeren · tik om te selecteren",
+    "details": "Projectdetails",
+    "overview": "Overzicht",
+    "features": "Functies",
+    "role": "Mijn rol",
+    "started": "Gestart",
+    "status": "Status",
+    "statuses": {
+      "live": "Live",
+      "inUse": "Live en in gebruik"
+    },
+    "techStack": "Technologieën",
+    "visitSite": "Bekijk website",
+    "repository": "Repository",
+    "privateRepository": "Privérepository",
+    "detailsSoon": "Meer details volgen binnenkort."
   }
 }
