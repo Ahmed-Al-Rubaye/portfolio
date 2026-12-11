@@ -40,3 +40,69 @@
     background-color: var(--color-amber-600);
   }
 }
+
+/* Projects carousel card: grows height first, then width; shrinks in reverse. */
+@layer components {
+  /* Scroll mode (more than 5 cards): each card is 1/5 of the row, the row scrolls. */
+  .project-card {
+    flex: none;
+    width: calc((100% - 4 * 1.25rem) / 5);
+    height: 20rem;
+    transition: width 180ms ease 0ms, height 180ms ease 180ms;
+
+    &:hover,
+    &:focus-visible {
+      width: max(35rem, calc((100% - 4 * 1.25rem) / 5));
+      height: 26.25rem;
+      transition: height 180ms ease 0ms, width 180ms ease 180ms;
+    }
+  }
+
+  /* Fill mode (5 cards or fewer): cards share the full width; the hovered one
+     takes a bigger share and its neighbours shrink, so nothing overflows. */
+  .project-card.project-card--fill {
+    flex: 1 1 0;
+    width: auto;
+    min-width: 0;
+    transition: flex-grow 180ms ease 0ms, height 180ms ease 180ms;
+
+    &:hover,
+    &:focus-visible {
+      width: auto;
+      flex-grow: 2;
+      transition: height 180ms ease 0ms, flex-grow 180ms ease 180ms;
+    }
+  }
+
+  /* Image is larger than the grown card, so the small card shows a centered crop. */
+  .project-card-image {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 54rem;
+    height: 36rem;
+    max-width: none;
+    object-fit: cover;
+    transform: translate(-50%, -50%) scale(1);
+    transition: transform 360ms ease;
+
+    .project-card:hover &,
+    .project-card:focus-visible & {
+      transform: translate(-50%, -50%) scale(1.08);
+    }
+  }
+
+  .project-card-desc {
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: max-height 150ms ease, opacity 100ms ease;
+
+    .project-card:hover &,
+    .project-card:focus-visible & {
+      max-height: 7.5rem;
+      opacity: 1;
+      transition: max-height 180ms ease 360ms, opacity 180ms ease 390ms;
+    }
+  }
+}

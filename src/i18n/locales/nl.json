@@ -1,8 +1,8 @@
 {
-  "nav" : {
-    "home" : "Home",
-    "projects" : "Projecten",
-    "about" : "Over mij"
+  "nav": {
+    "home": "Home",
+    "projects": "Projecten",
+    "about": "Over mij"
   },
   "home": {
     "p1": "Speler één",
@@ -31,5 +31,15 @@
   "footer": {
     "invitation": "Samenwerken?",
     "thanks": "Bedankt voor het spelen"
+  },
+  "projectsPage": {
+    "eyebrow": "Kies een level",
+    "title": "Projecten",
+    "hint": "Sleep om te scrollen · hover om te bekijken · klik om te selecteren",
+    "briefing": "Missiebriefing",
+    "selected": "Level {{num}} geselecteerd",
+    "noSelection": "Geen level geselecteerd",
+    "noSelectionHint": "Klik hierboven op een kaart om de details hier te laden.",
+    "detailsSoon": "Projectdetails volgen binnenkort."
   }
 }

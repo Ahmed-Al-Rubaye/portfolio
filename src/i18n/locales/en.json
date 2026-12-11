@@ -1,8 +1,8 @@
 {
-  "nav" : {
-    "home" : "Home",
-    "projects" : "Projects",
-    "about" : "About me"
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "about": "About me"
   },
   "home": {
     "p1": "Player one",
@@ -31,5 +31,15 @@
   "footer": {
     "invitation": "Want to team up?",
     "thanks": "Thanks for playing"
+  },
+  "projectsPage": {
+    "eyebrow": "Select stage",
+    "title": "Projects",
+    "hint": "Drag to scroll · hover to inspect · click to select",
+    "briefing": "Mission briefing",
+    "selected": "Stage {{num}} selected",
+    "noSelection": "No stage selected",
+    "noSelectionHint": "Click a card above to load its details here.",
+    "detailsSoon": "Project details coming soon."
   }
 }
