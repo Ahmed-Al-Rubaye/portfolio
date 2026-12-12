@@ -7,6 +7,14 @@
   --font-sans: "Chakra Petch", ui-sans-serif, system-ui, sans-serif;
 }
 
+/* iOS Safari shows the page background behind its bottom toolbar, right under the footer.
+   Same color as the footer's copyright bar, so that bar seems to continue behind the toolbar instead of white */
+@layer base {
+  html {
+    background-color: var(--color-slate-900);
+  }
+}
+
 @utility bg-grid {
   background-image: 
     linear-gradient(rgb(224 231 255 / 0.05) 1px, transparent 1px),
